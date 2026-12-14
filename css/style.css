@@ -1,0 +1,21 @@
+/* Additional styling on top of Bootstrap 5 */
+.app-navbar { background: linear-gradient(90deg, #14532d, #166534); }
+
+.stat-card { border-radius: .75rem; }
+.stat-icon {
+  width: 3rem; height: 3rem; border-radius: .75rem;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; flex-shrink: 0;
+}
+.min-w-0 { min-width: 0; }
+
+.card { border-radius: .75rem; }
+.card-header { border-top-left-radius: .75rem !important; border-top-right-radius: .75rem !important; }
+
+/* Highlight the form while editing */
+#formCard.editing { box-shadow: 0 0 0 .2rem rgba(25, 135, 84, .35) !important; }
+
+.table td, .table th { white-space: nowrap; }
+.table td.description-cell { white-space: normal; min-width: 140px; max-width: 220px; }
+
+.category-bar { height: .35rem; }
